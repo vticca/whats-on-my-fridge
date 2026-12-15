@@ -2,7 +2,7 @@
   const palettes = ["#e85e48","#507aa7","#e0aa37","#6d8b5c","#d67a83","#835d8d","#63a1a1"];
   const oldPalettes = ["#ff3b62","#247bff","#ffd21c","#32cf4f","#ff6a1a","#ee3fa8","#00bfd2"];
   const objects = [
-    {src:"assets/music-note.png",label:"음악"},{src:"assets/guinea-headphones.png",label:"기니"},{src:"assets/youtube-play-magnet.png",label:"유튜브"},{src:"assets/vintage-camera.png",label:"빈티지 카메라"},{src:"assets/shopping-cart.png",label:"쇼핑카트"},{src:"assets/world-map-magnet.png",label:"세계지도"},{src:"assets/red-ghost.png",label:"고스트"},{src:"assets/green-roof-house.png",label:"초록 지붕 집"},{src:"assets/ceramic-plant-pot.png",label:"화분"},{src:"assets/fried-egg.png",label:"계란후라이"},{src:"assets/star-yellow.png",label:"노란 별"},{src:"assets/star-green.png",label:"초록 별"},{src:"assets/star-blue.png",label:"파랑 별"}
+    {src:"assets/music-note.png",label:"음악"},{src:"assets/youtube-play-magnet.png",label:"유튜브"},{src:"assets/shopping-cart.png",label:"쇼핑카트"},{src:"assets/world-map-magnet.png",label:"세계지도"},{src:"assets/red-ghost.png",label:"고스트"},{src:"assets/green-roof-house.png",label:"초록 지붕 집"},{src:"assets/ceramic-plant-pot.png",label:"화분"},{src:"assets/fried-egg.png",label:"계란후라이"},{src:"assets/star-yellow.png",label:"노란 별"},{src:"assets/star-green.png",label:"초록 별"},{src:"assets/star-blue.png",label:"파랑 별"}
   ];
   const cities=[{name:"London",icon:"☎️",caption:"전화 부스"},{name:"New York",icon:"🍎",caption:"빅애플"},{name:"Paris",icon:"🗼",caption:"에펠탑"},{name:"Seoul",icon:"🏙️",caption:"서울의 밤"}];
   const $=id=>document.getElementById(id), app=$("app"), fridge=$("fridge"), inspector=$("inspector");
