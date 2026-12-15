@@ -1,6 +1,6 @@
 # what's on my fridge
 
-A browser-only fridge magnet studio. Add alphabet and illustrated magnets, upload a photo, arrange and rotate pieces, attach notes or links, and share a visitor view.
+A browser-only fridge magnet studio. Add alphabet and object magnets, upload a photo, arrange and rotate pieces, attach notes or links, and share a visitor view.
 
 ## Run locally
 
