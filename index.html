@@ -21,11 +21,11 @@
     <div class="preview-banner"><span>구경 모드 · 마그넷을 눌러 안에 담긴 링크나 메모를 열어보세요</span><button class="button icon" id="exitPreview" aria-label="편집 화면으로 돌아가기">×</button></div>
     <main class="layout">
       <section class="library-dock editor-only">
-        <div class="library-tabs" role="tablist"><button class="tab active" data-tab="letters">알파벳</button><button class="tab" data-tab="objects">오브제</button><button class="tab" data-tab="photos">사진</button><button class="tab" data-tab="cities">여행</button></div>
+        <div class="library-tabs" role="tablist"><button class="tab active" data-tab="letters">알파벳</button><button class="tab" data-tab="objects">오브제</button><button class="tab" data-tab="photos">사진</button></div>
         <section class="library-panel active" id="panel-letters"><p class="hint">알파벳 마그넷으로 이름이나 좋아하는 단어를 만들어봐요.</p><div class="letter-grid" id="letterGrid"></div></section>
         <section class="library-panel" id="panel-objects"><p class="hint">마음에 드는 물건을 눌러 냉장고에 붙여보세요.</p><div class="object-grid" id="objectGrid"></div><button class="button full" id="addNote">＋ 포스트잇 메모</button></section>
         <section class="library-panel" id="panel-photos"><p class="hint">내 사진을 마그넷이나 인화 사진으로 바꿔 붙여요.</p><label class="upload-zone" for="photoInput"><p>사진을 선택하면<br>마그넷 모양을 고를 수 있어요</p><span class="button inline">갤러리 열기</span></label><input id="photoInput" type="file" accept="image/*" hidden></section>
-        <section class="library-panel" id="panel-cities"><p class="hint">다녀온 도시의 기념품 마그넷을 골라봐요.</p><div class="city-form"><input id="cityInput" class="text-input" maxlength="18" placeholder="도시 이름"><button id="addCity" class="tiny-add" aria-label="도시 마그넷 추가">+</button></div><div id="cityGrid"></div></section>
+        
       </section>
       <section class="stage"><div class="canvas-wrap" id="canvas"><div class="fridge" id="fridge"></div></div><div class="empty-tip editor-only" id="dropHint">✳<strong>냉장고를 꾸며봐요</strong><span>아래 마그넷을 눌러 냉장고에 붙여보세요</span></div></section>
       <aside class="side-right editor-only"><p class="section-label">마그넷에 담기</p><h2 class="panel-title">무엇과 연결할까요?</h2><p class="panel-sub">마그넷을 선택해 링크나 메모를 연결해요. 연결 없이 장식으로만 둘 수도 있어요.</p><div id="inspector"><div class="inspector-empty"><div><span>✳</span>냉장고 위 마그넷을 눌러<br>연결할 링크나 메모를 설정해요.</div></div></div><div class="save-note">완성한 냉장고는 브라우저에 자동 저장돼요.<br>공유 링크로 친구에게 보여줄 수 있어요.</div></aside>
